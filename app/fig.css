@@ -33,7 +33,9 @@
 /* font metric fixes (her Pricedown/Outfit run a bit wider in browsers than in Figma) */
 .fig [data-node-id="0:1373"]{letter-spacing:1.8px}
 .fig [data-name="Background"] p{white-space:nowrap}
-.fig .fig-gborder{border-image:linear-gradient(180deg,#cf1acb00 15%,#cf1acb) 1}
+.fig .fig-gborder{border-color:transparent!important}
+.fig .fig-gborder::after{content:'';position:absolute;inset:-3px;z-index:1;pointer-events:none;border-radius:9px;padding:2.9px;background:linear-gradient(180deg,#cf1acb00 5%,#cf1acb);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
 .fig [data-node-id="0:243"]:not([class*="size-"]){width:24px;height:24px;transform:rotate(180deg)}
 .fig [class*="text-box-trim:trim-both"]{text-box-trim:trim-both;text-box-edge:cap alphabetic}
 .fig [class*="text-box-trim:trim-both"] > p{text-box-trim:trim-both;text-box-edge:cap alphabetic}
+.fig .fig-tab-on p{color:#ff53bc;text-shadow:0 0 12px #ff53bc88}
