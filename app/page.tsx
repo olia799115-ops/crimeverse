@@ -10,12 +10,20 @@ import Countdown from '@/components/Countdown';
 import Winners from '@/components/Winners';
 import Avatar from '@/components/Avatar';
 import CtaButton from '@/components/CtaButton';
+import FigCanvas from '@/components/fig/FigCanvas';
+import FigWire from '@/components/fig/FigWire';
+import FigHome from '@/figma/FigHome';
 
 const by = (tag: string) => GAMES.filter((g) => g.tags.includes(tag));
 
 export default function Home() {
   return (
     <>
+      <div className="desk-only fig-page">
+        <FigCanvas id="home" y0={84} h={8013 - 84} full={8519}><FigHome /></FigCanvas>
+        <FigWire page="home" />
+      </div>
+      <div className="mob-only">
       <Hero />
       <div className="wrap">
         <Ticker />
@@ -98,6 +106,7 @@ export default function Home() {
           </div>
         </section>
       </div>
+    </div>
     </>
   );
 }

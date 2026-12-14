@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1844.12" height="860.444" viewBox="0 0 1844.12 860.444" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Rectangle 2504" filter="url(#filter0_f_0_2634)">
+<use xlink:href="#stroke0_0_2634" fill="#1E002E"/>
+<mask id="stroke1_0_2634" fill="white">
+<use xlink:href="#stroke0_0_2634"/>
+</mask>
+<path d="M32.5931 762.585L1810.37 840.431C1817.86 840.759 1824.12 834.774 1824.12 827.275V33.1698C1824.12 25.5297 1817.64 19.493 1810.02 20.0337L32.2371 146.165C25.343 146.654 20 152.39 20 159.301V749.428C20 756.477 25.5507 762.276 32.5931 762.585Z" stroke-width="20" stroke="#C70798" mask="url(#stroke1_0_2634)"/>
+</g>
+<defs>
+<filter id="filter0_f_0_2634" x="0" y="-4.76837e-07" width="1844.12" height="860.444" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="10" result="effect1_foregroundBlur_0_2634"/>
+</filter>
+<path id="stroke0_0_2634" d="M20 159.301C20 152.39 25.343 146.654 32.2371 146.165L1810.02 20.0337C1817.64 19.493 1824.12 25.5297 1824.12 33.1698V827.275C1824.12 834.774 1817.86 840.759 1810.37 840.431L32.5931 762.585C25.5507 762.276 20 756.477 20 749.428V159.301Z"/>
+</defs>
+</svg>

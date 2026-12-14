@@ -1,0 +1,39 @@
+/* Figma canvases: exact design px, scaled with zoom = viewport / 1920 */
+.fig{position:relative;width:1920px;overflow:hidden;zoom:var(--fz,1);margin:0 auto}
+.fig-inner{position:relative;width:1920px}
+.fig img{user-select:none;-webkit-user-drag:none}
+.ff-price{font-family:var(--font-pricedown),'Russo One',sans-serif}
+.ff-russo{font-family:'Russo One',sans-serif}
+.ff-outfit{font-family:'Outfit',sans-serif}
+.fig [data-fx]{cursor:pointer;transition:filter .2s ease,transform .25s ease}
+.fig [data-fx]:hover{filter:brightness(1.15) drop-shadow(0 0 14px rgba(255,64,200,.45))}
+.fig [data-fx]:active{transform:translateY(1px)}
+.fig [data-fx]:focus-visible{outline:2px solid #ff53bc;outline-offset:4px;border-radius:8px}
+.fig [data-node-id="0:1669"]>[data-fx]:hover,.fig [data-node-id="0:1812"]>[data-fx]:hover,.fig [data-node-id="0:1871"]>[data-fx]:hover,
+.fig [data-node-id="0:1726"]>[data-fx]:hover{transform:translateY(-8px)}
+.fig-head{position:sticky;top:0;z-index:60;background:#01041b}
+.fig-page{background:#01041b}
+/* companies marquee */
+@keyframes cv-drift{from{transform:translateX(0)}to{transform:translateX(-140px)}}
+.fig [data-node-id="0:1999"]{animation:cv-drift 14s ease-in-out infinite alternate}
+.fig [data-node-id="0:1961"]{animation:cv-drift 14s ease-in-out infinite alternate-reverse}
+@media (prefers-reduced-motion:reduce){.fig [data-node-id="0:1999"],.fig [data-node-id="0:1961"]{animation:none}}
+/* logged-in header */
+.cv-auth .fig [data-node-id="0:2179"]{display:none}
+.fu{position:absolute;right:60px;top:21px;display:flex;gap:12px;align-items:center;z-index:3}
+.fu-bal{height:42px;padding:0 8px 0 14px;border:0;border-radius:8px;background:#f1f4f814;color:#fff;font:14px 'Russo One',sans-serif;display:flex;gap:10px;align-items:center;cursor:pointer}
+.fu-coin{color:#ff53bc}
+.fu-plus{display:grid;place-items:center;width:28px;height:28px;border-radius:6px;background:linear-gradient(#bb1ba5,#67065a);font-size:18px}
+.fu-me{border:0;background:none;padding:0;cursor:pointer;border-radius:50%}
+.fu-drop{position:absolute;right:0;top:54px;min-width:200px;display:grid;padding:8px;border-radius:12px;background:#13152a;border:1px solid #cf10a3;box-shadow:0 18px 40px #000a}
+.fu-drop a,.fu-drop button{padding:12px 14px;border-radius:8px;color:#fff;font:15px 'Russo One',sans-serif;text-align:left;background:none;border:0;cursor:pointer;text-decoration:none}
+.fu-drop a:hover,.fu-drop button:hover{background:#f1f4f814}
+@media (max-width:899px){.desk-only{display:none!important}}
+@media (min-width:900px){.mob-only{display:none!important}}
+/* font metric fixes (her Pricedown/Outfit run a bit wider in browsers than in Figma) */
+.fig [data-node-id="0:1373"]{letter-spacing:1.8px}
+.fig [data-name="Background"] p{white-space:nowrap}
+.fig .fig-gborder{border-image:linear-gradient(180deg,#cf1acb00 15%,#cf1acb) 1}
+.fig [data-node-id="0:243"]:not([class*="size-"]){width:24px;height:24px;transform:rotate(180deg)}
+.fig [class*="text-box-trim:trim-both"]{text-box-trim:trim-both;text-box-edge:cap alphabetic}
+.fig [class*="text-box-trim:trim-both"] > p{text-box-trim:trim-both;text-box-edge:cap alphabetic}

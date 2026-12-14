@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="61.3295" height="61.3295" viewBox="0 0 61.3295 61.3295" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="SolanaBadge">
+<g id="Vector">
+<path d="M16.8653 38.7399C17.1155 38.5007 17.4547 38.3664 17.8084 38.3664H50.4387C51.0331 38.3664 51.3307 39.0543 50.9102 39.4564L44.4625 45.6222C44.2124 45.8615 43.8731 45.9959 43.5195 45.9959H10.8891C10.2948 45.9959 9.99717 45.3079 10.4176 44.9058L16.8653 38.7399Z" fill="url(#paint0_linear_0_2630)"/>
+<path d="M16.8653 15.7048C17.1155 15.4655 17.4547 15.3311 17.8084 15.3311H50.4387C51.0331 15.3311 51.3307 16.019 50.9102 16.4212L44.4625 22.587C44.2123 22.8262 43.8731 22.9606 43.5195 22.9606H10.8891C10.2948 22.9606 9.99717 22.2727 10.4176 21.8706L16.8653 15.7048Z" fill="url(#paint1_linear_0_2630)"/>
+<path d="M44.4625 27.149C44.2123 26.9098 43.8731 26.7754 43.5195 26.7754H10.8891C10.2948 26.7754 9.99717 27.4633 10.4176 27.8654L16.8653 34.0312C17.1155 34.2705 17.4547 34.4049 17.8084 34.4049H50.4387C51.0331 34.4049 51.3307 33.717 50.9102 33.3148L44.4625 27.149Z" fill="url(#paint2_linear_0_2630)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_2630" x1="37.8623" y1="6.91965" x2="16.7983" y2="49.0763" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00FFA3"/>
+<stop offset="1" stop-color="#DC1FFF"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_2630" x1="37.8623" y1="6.91965" x2="16.7983" y2="49.0763" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00FFA3"/>
+<stop offset="1" stop-color="#DC1FFF"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_2630" x1="37.8623" y1="6.91965" x2="16.7983" y2="49.0763" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00FFA3"/>
+<stop offset="1" stop-color="#DC1FFF"/>
+</linearGradient>
+</defs>
+</svg>
