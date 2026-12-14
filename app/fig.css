@@ -31,7 +31,7 @@
 @media (max-width:899px){.desk-only{display:none!important}}
 @media (min-width:900px){.mob-only{display:none!important}}
 /* font metric fixes (her Pricedown/Outfit run a bit wider in browsers than in Figma) */
-.fig [data-node-id="0:1373"]{letter-spacing:1.8px}
+.fig [data-node-id="0:1373"],.fig [data-node-id="0:3338"]{letter-spacing:1.8px}
 .fig [data-name="Background"] p{white-space:nowrap}
 .fig .fig-gborder{border-color:transparent!important}
 .fig .fig-gborder::after{content:'';position:absolute;inset:-3px;z-index:1;pointer-events:none;border-radius:9px;padding:2.9px;background:linear-gradient(180deg,#cf1acb00 5%,#cf1acb);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}

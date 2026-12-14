@@ -40,6 +40,10 @@ export const PAGE_ACTS: Record<string, Record<string, Act>> = {
     '0:1658': '/tournament', '0:1951': { modal: 'wallet' },
     '0:1668': '/lobby?cat=popular', '0:1811': '/lobby?cat=new', '0:1870': '/lobby?cat=new',
   },
+  home2: {
+    '0:3341': { modal: 'wallet' }, '0:3344': { modal: 'wallet' },
+    '0:2562': '/games/crash', '0:2608': '/games/slot', '0:2625': '/info/help',
+  },
   lobby: {
     '0:3474': '/bonuses', '0:3494': '/bonuses', '0:3514': '/games/slot',
     '0:3575': '/games/mines', '0:3591': '/games/roulette', '0:3609': '/games/slot', '0:3625': '/games/dice', '0:3641': '/games/crash',
@@ -64,7 +68,17 @@ const TAB_FILTER: Record<string, (slug: string) => boolean> = {
   Fishing: (s) => GAMES.find((g) => g.slug === s)?.type === 'crash',
 };
 
-const COUNTDOWN: Record<string, [string, string, string]> = { home: ['0:1646', '0:1652', '0:1656'] };
+const COUNTDOWN: Record<string, string[]> = {
+  home: ['0:1646', '0:1652', '0:1656'],
+  home2: ['0:2550', '0:2556', '0:2560', '0:2596', '0:2602', '0:2606'],
+};
+
+/** Lists whose items link to a game page when their text names a game */
+const GAME_LISTS: Record<string, string[]> = { home: ['0:1524'], home2: ['0:2460', '0:2867'] };
+const gameIn = (text: string) => {
+  const lines = text.split('\n').map((x) => slug(x)).filter(Boolean);
+  return GAMES.find((g) => lines.includes(g.slug));
+};
 
 export default function FigWire({ page }: { page: string }) {
   const router = useRouter();
@@ -162,10 +176,12 @@ export default function FigWire({ page }: { page: string }) {
       pick(first || tabs[0]);
     }
 
-    // Crime Kings table rows
-    root.querySelectorAll<HTMLElement>('[data-node-id="0:1524"] > *').forEach((r) => {
-      const t = r.innerText.split('\n').map((x) => x.trim()).find(Boolean);
-      if (t) bind(r, `/game/${slug(t)}/`, t);
+    // Crime Kings table rows, top-game ticker
+    (GAME_LISTS[page] || []).forEach((id) => {
+      q(id)?.querySelectorAll<HTMLElement>(':scope > *').forEach((r) => {
+        const g = gameIn(r.innerText);
+        if (g) bind(r, `/game/${g.slug}/`, g.title);
+      });
     });
 
     // footer links
@@ -184,7 +200,7 @@ export default function FigWire({ page }: { page: string }) {
       const tick = () => {
         const s = Math.max(0, Math.round((end - Date.now()) / 1000));
         const v = [Math.floor(s / 3600), Math.floor((s % 3600) / 60), s % 60];
-        els.forEach((el, k) => { if (el) el.textContent = String(v[k]).padStart(2, '0'); });
+        els.forEach((el, k) => { if (el) el.textContent = String(v[k % 3]).padStart(2, '0'); });
       };
       tick();
       timer = window.setInterval(tick, 1000);

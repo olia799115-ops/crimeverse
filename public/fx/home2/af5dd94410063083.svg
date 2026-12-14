@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1241" height="67" viewBox="0 0 1241 67" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Rectangle 34624769">
+<use xlink:href="#stroke0_0_3388" fill="#222542"/>
+<mask id="stroke1_0_3388" fill="white">
+<use xlink:href="#stroke0_0_3388"/>
+</mask>
+<path d="M9.14269 67H1231.86C1236.91 67 1241 62.9067 1241 57.8573V9.1427C1241 4.09333 1236.91 0 1231.86 0H9.1427C4.09333 0 0 4.09333 0 9.1427V57.8573C0 62.9067 4.09331 67 9.14269 67Z" stroke-width="4" stroke="url(#paint0_linear_0_3388)" mask="url(#stroke1_0_3388)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_3388" x1="0" y1="33.5" x2="1241" y2="33.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CF10A3"/>
+<stop offset="0.509615" stop-color="#FFACF3"/>
+<stop offset="0.913462" stop-color="#E53FC5"/>
+</linearGradient>
+<path id="stroke0_0_3388" d="M0 9.1427C0 4.09333 4.09333 0 9.1427 0H1231.86C1236.91 0 1241 4.09333 1241 9.1427V57.8573C1241 62.9067 1236.91 67 1231.86 67H9.14269C4.09331 67 0 62.9067 0 57.8573V9.1427Z"/>
+</defs>
+</svg>
