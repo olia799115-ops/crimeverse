@@ -68,3 +68,12 @@
 .rf-total{position:absolute;color:#ffffffb3;font-size:18px;letter-spacing:.5px}
 .rf-total button{background:none;border:0;color:#ff53bc;font:inherit;cursor:pointer;text-decoration:underline}
 .fig [data-node-id="0:4236"]{outline:none;min-width:60px;cursor:text}
+/* crash */
+[data-fig="crash"] [data-node-id="0:4581"]{transition:color .2s}
+.cf-run [data-node-id="0:4581"]{animation:cf-glow .8s ease-in-out infinite alternate}
+.cf-bust [data-node-id="0:4581"]{color:#ff3d8b!important}
+.cf-run [data-node-id="0:4386"]{animation:cf-shake .12s linear infinite}
+@keyframes cf-glow{to{text-shadow:0 0 30px #1cff9e,0 4px 4px #00000080}}
+@keyframes cf-shake{50%{transform:translate(1px,-1px)}}
+.fig [data-node-id="0:4538"]{outline:none;cursor:text}
+@media (prefers-reduced-motion:reduce){.cf-run [data-node-id="0:4386"],.cf-run [data-node-id="0:4581"]{animation:none}}
