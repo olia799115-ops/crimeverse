@@ -25,7 +25,7 @@
   --wrap: 1800px;
   --pad: clamp(16px, 3.2vw, 60px);
   --header: 76px;
-  --f-display: 'Pricedown', 'Russo One', system-ui, sans-serif;
+  --f-display: var(--font-pricedown), 'Russo One', system-ui, sans-serif;
   --f-head: 'Russo One', system-ui, sans-serif;
   --f-body: 'Outfit', system-ui, sans-serif;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -51,7 +51,7 @@ input, select { font: inherit; color: inherit; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* type */
-.display { font-family: var(--f-display); font-weight: 400; line-height: 1.02; letter-spacing: 0.01em; text-transform: uppercase; margin: 0;
+.display { font-family: var(--f-display); font-weight: 400; line-height: 0.92; letter-spacing: 0.01em; text-transform: uppercase; margin: 0;
   text-shadow: 3px 3px 0 var(--magenta), 0 0 30px rgba(215, 16, 171, 0.35); }
 .h-sec { font-family: var(--f-head); font-weight: 400; text-transform: uppercase; letter-spacing: 0.04em; font-size: clamp(18px, 1.6vw, 26px); margin: 0; }
 .eyebrow { font-family: var(--f-head); text-transform: uppercase; letter-spacing: 0.18em; color: var(--pink); font-size: 13px; }

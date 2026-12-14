@@ -5,7 +5,7 @@
 .hero-glow { position: absolute; right: 12%; top: 22%; width: 640px; height: 640px; border-radius: 50%; background: radial-gradient(circle, rgba(250,97,216,.55), rgba(67,32,130,.25) 45%, transparent 70%); filter: blur(10px); z-index: -2; }
 .hero-char { position: absolute; right: max(4%, calc(50% - 860px)); bottom: 0; height: 92%; width: auto; max-width: none; z-index: -1; filter: drop-shadow(0 20px 60px rgba(0,0,0,.6)); }
 .hero-in { padding-top: 40px; padding-bottom: 80px; }
-.hero-h { font-size: clamp(44px, 6.2vw, 104px); max-width: 900px; }
+.hero-h { font-size: clamp(54px, 7.4vw, 124px); max-width: 900px; }
 .hero-mask { display: block; overflow: hidden; padding-bottom: .06em; }
 .hero-line { display: block; }
 .hero-sub { font-family: var(--f-head); text-transform: uppercase; letter-spacing: .08em; font-size: clamp(16px, 1.5vw, 24px); margin: 22px 0 34px; max-width: 640px; }
