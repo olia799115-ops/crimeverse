@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from 'next';
 import '@fontsource/russo-one/400.css';
-import '@fontsource/bungee/400.css';
 import '@fontsource/outfit/400.css';
 import '@fontsource/outfit/500.css';
 import '@fontsource/outfit/600.css';

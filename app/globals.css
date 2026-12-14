@@ -25,7 +25,7 @@
   --wrap: 1800px;
   --pad: clamp(16px, 3.2vw, 60px);
   --header: 76px;
-  --f-display: 'Bungee', 'Russo One', system-ui, sans-serif;
+  --f-display: 'Pricedown', 'Russo One', system-ui, sans-serif;
   --f-head: 'Russo One', system-ui, sans-serif;
   --f-body: 'Outfit', system-ui, sans-serif;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);

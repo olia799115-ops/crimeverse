@@ -12,7 +12,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@fontsource/bungee": "^5.3.1",
     "@fontsource/outfit": "^5.3.1",
     "@fontsource/russo-one": "^5.3.1",
     "@gsap/react": "^2.1.2",
